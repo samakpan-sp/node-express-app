@@ -1,0 +1,20 @@
+*{
+    margin: 0 auto;
+    padding: o;
+    box-sizing: border-box;
+}
+
+body{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    font-size: 32px;
+    margin-top: 25px;
+}
+
+p{
+    font-size: 18px;
+    border-left: 1px solid pink;
+}
