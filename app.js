@@ -19,7 +19,7 @@ app.use((req, res) => {
   res.status(404).render('404');
 });
 
-const PORT = 8080;
+const PORT = 3001;
 
 app.listen(PORT, () => {
   console.log(`Server is running at port: ${PORT}`);
